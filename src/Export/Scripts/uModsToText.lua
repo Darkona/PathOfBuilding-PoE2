@@ -123,7 +123,7 @@ for _, name in ipairs(itemTypes) do
 	for line in io.lines("Uniques/"..name..".lua") do
 		local specName, specVal = line:match("^([%a ]+): (.+)$")
 		if line:match("]],") then -- start new unique
-			assert(base, "Missing base type while exporting "..name..".lua")
+			assert(base, "Missing base type while exporting "..name..".lua: "..tostring(lines[1]).." / "..tostring(lines[2]))
 			if uniqueReqLevel > baseReqLevel then
 				table.insert(lines, "Requires Level "..uniqueReqLevel)
 			end

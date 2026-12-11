@@ -671,27 +671,14 @@ statMap = {
 #mods
 #skillEnd
 
-#skill TriggeredSparkEmpowerPlayer
-#hideFromSideBar
-#set TriggeredSparkEmpowerPlayer
-#flags
-#mods
-#skillEnd
-
 #skill TriggeredEmpoweredSparkPlayer
 #set TriggeredEmpoweredSparkPlayer
-#flags hit projectile duration
-#mods
-#set TriggeredEmpoweredSparkColdInfusedPlayer
 #flags hit projectile duration
 #mods
 #skillEnd
 
 #skill TriggeredEmpoweredSparkPlayerTwo
 #set TriggeredEmpoweredSparkPlayerTwo
-#flags hit projectile duration
-#mods
-#set TriggeredEmpoweredSparkColdInfusedPlayerTwo
 #flags hit projectile duration
 #mods
 #skillEnd
@@ -1108,8 +1095,8 @@ statMap = {
 #skillEnd
 
 #minionList LivingLightning
-#skill TriggeredLivingLightningPlayer
-#set TriggeredLivingLightningPlayer
+#skill TriggeredLivingLightningAttackPlayer
+#set TriggeredLivingLightningAttackPlayer
 #flags minion
 statMap = {
 	["living_lightning_maximum_number_of_attacks"] = {
@@ -1128,8 +1115,8 @@ statMap = {
 #skillEnd
 
 #minionList LivingLightning
-#skill TriggeredLivingLightningPlayerTwo
-#set TriggeredLivingLightningPlayerTwo
+#skill TriggeredLivingLightningAttackPlayerTwo
+#set TriggeredLivingLightningAttackPlayerTwo
 #flags minion
 statMap = {
 	["minion_1%_damage_+%_per_X_player_strength"] = {

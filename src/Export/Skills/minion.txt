@@ -198,8 +198,8 @@ skills["MinionInstability"] = {
 #mods
 #skillEnd
 
-#skill LivingLightningZap Zap
-#set LivingLightningZap
+#skill LivingLightningZapAttack Zap
+#set LivingLightningZapAttack
 #flags attack melee chaining
 statMap = {
 	["living_lightning_damage_+%_final_per_additional_hit"] = {
